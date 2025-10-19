@@ -19,6 +19,6 @@ COPY .dockerignore /app/.dockerignore
 
 
 # Run the command to start the application
-CMD ["npm", "run", "start"]
+CMD ["npm", "run", "dev"]
 
 
